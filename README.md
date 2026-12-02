@@ -1,7 +1,7 @@
 # voice-assistant - Oasis Project
 A python voice assistant that listens to voice commands and responds with speech.
 
-##Features
+## Features
 - Responds to "Hello"
 - Tells current time and date
 - Performs web search - Say "Search for Pakistan" and it opens google search in the browser
