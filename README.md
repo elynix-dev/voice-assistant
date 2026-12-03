@@ -1,4 +1,4 @@
-# voice-assistant - Oasis Project
+# Voice Assistant - Oasis Infobyte Project 1
 A python voice assistant that listens to voice commands and responds with speech.
 
 ## Features
